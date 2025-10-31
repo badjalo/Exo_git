@@ -115,13 +115,14 @@ volumes:
   - ./theme-name/trunk/:/var/www/html/wp-content/themes/theme-name
 ```
 
-### Developing a Plugin
+### Developing a Plugin (Modefication de volume)
 
 Configure the volume to load the plugin in the container in the `docker-compose.yml`:
 
 ```
 volumes:
   - ./plugin-name/trunk/:/var/www/html/wp-content/plugins/plugin-name
+   - wp_plugin_data:/var/www/html/wp-content/plugins/votre-plugin
 ```
 
 ### WP CLI
